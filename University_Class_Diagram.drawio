@@ -1,0 +1,255 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="Ya-R6IpWWEv_EWVibm_S">
+    <mxGraphModel dx="2191" dy="1351" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ThiqPTz-ExbdErOsoag8-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=56.727272727272734;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="&lt;&lt;Abstract&gt;&gt;&#xa;Person" vertex="1">
+          <mxGeometry height="216.72727272727275" width="157" x="612" y="262" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-2" parent="ThiqPTz-ExbdErOsoag8-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+int Id" vertex="1">
+          <mxGeometry height="38" width="157" y="56.727272727272734" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-3" parent="ThiqPTz-ExbdErOsoag8-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string Name" vertex="1">
+          <mxGeometry height="38" width="157" y="94.72727272727273" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-4" parent="ThiqPTz-ExbdErOsoag8-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string Email" vertex="1">
+          <mxGeometry height="38" width="157" y="132.72727272727275" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-5" parent="ThiqPTz-ExbdErOsoag8-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="157" y="170.72727272727275" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-6" parent="ThiqPTz-ExbdErOsoag8-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+Login()" vertex="1">
+          <mxGeometry height="38" width="157" y="178.72727272727275" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-7" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="Student" vertex="1">
+          <mxGeometry height="168" width="260" x="834" y="564" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-8" parent="ThiqPTz-ExbdErOsoag8-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string StudentTicketId" vertex="1">
+          <mxGeometry height="40" width="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-9" parent="ThiqPTz-ExbdErOsoag8-7" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="260" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-10" parent="ThiqPTz-ExbdErOsoag8-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+RegisterOnCourse(Course c)" vertex="1">
+          <mxGeometry height="40" width="260" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-11" parent="ThiqPTz-ExbdErOsoag8-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+PassExam(Exam e)" vertex="1">
+          <mxGeometry height="40" width="260" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-12" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36.8;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="Teacher" vertex="1">
+          <mxGeometry height="192.8" width="282" x="264" y="552" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-13" parent="ThiqPTz-ExbdErOsoag8-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string Department" vertex="1">
+          <mxGeometry height="37" width="282" y="36.8" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-14" parent="ThiqPTz-ExbdErOsoag8-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+List courses" vertex="1">
+          <mxGeometry height="37" width="282" y="73.8" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-15" parent="ThiqPTz-ExbdErOsoag8-12" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="282" y="110.8" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-16" parent="ThiqPTz-ExbdErOsoag8-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+SetGrade(Student s, int grade)" vertex="1">
+          <mxGeometry height="37" width="282" y="118.8" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-17" parent="ThiqPTz-ExbdErOsoag8-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ManageSchedule()" vertex="1">
+          <mxGeometry height="37" width="282" y="155.8" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-18" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40.57142857142857;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="Admin" vertex="1">
+          <mxGeometry height="130.57142857142856" width="188" x="596" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-19" parent="ThiqPTz-ExbdErOsoag8-18" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="188" y="40.57142857142857" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-20" parent="ThiqPTz-ExbdErOsoag8-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ManageUsers()" vertex="1">
+          <mxGeometry height="41" width="188" y="48.57142857142857" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-21" parent="ThiqPTz-ExbdErOsoag8-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+ManageStructure()" vertex="1">
+          <mxGeometry height="41" width="188" y="89.57142857142857" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-22" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="University" vertex="1">
+          <mxGeometry height="168" width="225" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-23" parent="ThiqPTz-ExbdErOsoag8-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string Name" vertex="1">
+          <mxGeometry height="40" width="225" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-24" parent="ThiqPTz-ExbdErOsoag8-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string Address" vertex="1">
+          <mxGeometry height="40" width="225" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-25" parent="ThiqPTz-ExbdErOsoag8-22" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="225" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-26" parent="ThiqPTz-ExbdErOsoag8-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+AddFaculty(Faculty f)" vertex="1">
+          <mxGeometry height="40" width="225" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-27" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38.857142857142854;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="Faculty" vertex="1">
+          <mxGeometry height="135.85714285714286" width="181" x="42" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-28" parent="ThiqPTz-ExbdErOsoag8-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string Name" vertex="1">
+          <mxGeometry height="39" width="181" y="38.857142857142854" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-29" parent="ThiqPTz-ExbdErOsoag8-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+List departments" vertex="1">
+          <mxGeometry height="39" width="181" y="77.85714285714286" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-30" parent="ThiqPTz-ExbdErOsoag8-27" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="19" width="181" y="116.85714285714286" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-31" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38.857142857142854;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="Department" vertex="1">
+          <mxGeometry height="135.85714285714286" width="163" x="51" y="576" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-32" parent="ThiqPTz-ExbdErOsoag8-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string Name" vertex="1">
+          <mxGeometry height="39" width="163" y="38.857142857142854" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-33" parent="ThiqPTz-ExbdErOsoag8-31" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+List courses" vertex="1">
+          <mxGeometry height="39" width="163" y="77.85714285714286" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-34" parent="ThiqPTz-ExbdErOsoag8-31" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="19" width="163" y="116.85714285714286" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-35" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="Course" vertex="1">
+          <mxGeometry height="168" width="216" x="577" y="818" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-36" parent="ThiqPTz-ExbdErOsoag8-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string Title" vertex="1">
+          <mxGeometry height="40" width="216" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-37" parent="ThiqPTz-ExbdErOsoag8-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+int Credits" vertex="1">
+          <mxGeometry height="40" width="216" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-38" parent="ThiqPTz-ExbdErOsoag8-35" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="216" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-39" parent="ThiqPTz-ExbdErOsoag8-35" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+SetTeacher(Teacher t)" vertex="1">
+          <mxGeometry height="40" width="216" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-40" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=38.857142857142854;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="Exam" vertex="1">
+          <mxGeometry height="135.85714285714286" width="159" x="605" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-41" parent="ThiqPTz-ExbdErOsoag8-40" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+DateTime Date" vertex="1">
+          <mxGeometry height="39" width="159" y="38.857142857142854" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-42" parent="ThiqPTz-ExbdErOsoag8-40" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+string Room" vertex="1">
+          <mxGeometry height="39" width="159" y="77.85714285714286" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-43" parent="ThiqPTz-ExbdErOsoag8-40" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="19" width="159" y="116.85714285714286" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-44" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=45.333333333333336;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="Schedule" vertex="1">
+          <mxGeometry height="143.33333333333334" width="167" x="1144" y="576" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-45" parent="ThiqPTz-ExbdErOsoag8-44" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+List entries" vertex="1">
+          <mxGeometry height="45" width="167" y="45.333333333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-46" parent="ThiqPTz-ExbdErOsoag8-44" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1">
+          <mxGeometry height="8" width="167" y="90.33333333333334" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-47" parent="ThiqPTz-ExbdErOsoag8-44" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="+UpdateEntry()" vertex="1">
+          <mxGeometry height="45" width="167" y="98.33333333333334" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-48" edge="1" parent="1" source="ThiqPTz-ExbdErOsoag8-1" style="curved=1;startArrow=block;startSize=16;startFill=0;endArrow=none;exitX=1;exitY=0.69;entryX=0.5;entryY=0;rounded=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ThiqPTz-ExbdErOsoag8-7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="964" y="515" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-49" edge="1" parent="1" source="ThiqPTz-ExbdErOsoag8-1" style="curved=1;startArrow=block;startSize=16;startFill=0;endArrow=none;exitX=0;exitY=0.68;entryX=0.5;entryY=0;rounded=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ThiqPTz-ExbdErOsoag8-12" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="515" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-50" edge="1" parent="1" source="ThiqPTz-ExbdErOsoag8-1" style="curved=1;startArrow=block;startSize=16;startFill=0;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ThiqPTz-ExbdErOsoag8-18" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-51" edge="1" parent="1" source="ThiqPTz-ExbdErOsoag8-22" style="curved=1;startArrow=diamondThin;startSize=14;startFill=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ThiqPTz-ExbdErOsoag8-27" value="композиция">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-52" parent="ThiqPTz-ExbdErOsoag8-51" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=right;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-53" parent="ThiqPTz-ExbdErOsoag8-51" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=left;verticalAlign=bottom;" value="*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-54" edge="1" parent="1" source="ThiqPTz-ExbdErOsoag8-27" style="curved=1;startArrow=diamondThin;startSize=14;startFill=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ThiqPTz-ExbdErOsoag8-31" value="композиция">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-55" parent="ThiqPTz-ExbdErOsoag8-54" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=right;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-56" parent="ThiqPTz-ExbdErOsoag8-54" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=left;verticalAlign=bottom;" value="*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-57" edge="1" parent="1" source="ThiqPTz-ExbdErOsoag8-31" style="curved=1;startArrow=none;endArrow=none;exitX=0.5;exitY=1;entryX=0;entryY=0.36;rounded=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ThiqPTz-ExbdErOsoag8-35" value="закреплен">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="133" y="781" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-58" parent="ThiqPTz-ExbdErOsoag8-57" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=left;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-59" parent="ThiqPTz-ExbdErOsoag8-57" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=right;verticalAlign=bottom;" value="*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-60" edge="1" parent="1" source="ThiqPTz-ExbdErOsoag8-12" style="curved=1;startArrow=none;endArrow=none;exitX=0.5;exitY=1;entryX=0;entryY=0.22;rounded=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ThiqPTz-ExbdErOsoag8-35" value="ведет">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="781" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-61" parent="ThiqPTz-ExbdErOsoag8-60" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=left;verticalAlign=top;" value="*" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-62" parent="ThiqPTz-ExbdErOsoag8-60" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=right;verticalAlign=bottom;" value="*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-63" edge="1" parent="1" source="ThiqPTz-ExbdErOsoag8-7" style="curved=1;startArrow=none;endArrow=none;exitX=0.5;exitY=1;entryX=1;entryY=0.22;rounded=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ThiqPTz-ExbdErOsoag8-35" value="обучается">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="964" y="781" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-64" parent="ThiqPTz-ExbdErOsoag8-63" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=right;verticalAlign=top;" value="*" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-65" parent="ThiqPTz-ExbdErOsoag8-63" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=left;verticalAlign=bottom;" value="*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-66" edge="1" parent="1" source="ThiqPTz-ExbdErOsoag8-35" style="curved=1;startArrow=none;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ThiqPTz-ExbdErOsoag8-40" value="включает">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-67" parent="ThiqPTz-ExbdErOsoag8-66" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=right;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-68" parent="ThiqPTz-ExbdErOsoag8-66" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=left;verticalAlign=bottom;" value="*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-69" edge="1" parent="1" source="ThiqPTz-ExbdErOsoag8-44" style="curved=1;startArrow=none;endArrow=none;exitX=0.5;exitY=1;entryX=1;entryY=0.36;rounded=0;fillColor=#0050ef;strokeColor=#001DBC;" target="ThiqPTz-ExbdErOsoag8-35" value="организует">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1228" y="781" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-70" parent="ThiqPTz-ExbdErOsoag8-69" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=right;verticalAlign=top;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="ThiqPTz-ExbdErOsoag8-71" parent="ThiqPTz-ExbdErOsoag8-69" style="edgeLabel;resizable=0;labelBackgroundColor=none;fontSize=12;align=left;verticalAlign=bottom;" value="*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
